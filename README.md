@@ -21,4 +21,4 @@ Audible ki audiobooks ke data se bana book recommendation system, jisme data cle
 - Dataset me publication year aur user-wise ratings nahi hain
 - Kai books ka description/genre missing hai
 
-[Deploy ke baad yahan link daalna]
+[https://audible-insights-kkmehra77.streamlit.app/]
